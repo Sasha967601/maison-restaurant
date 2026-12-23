@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бронювання — Maison</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">MAISON</a>
+
+            <button class="nav-toggle" type="button"
+                    aria-controls="site-nav" aria-expanded="false">
+                Меню сайту
+            </button>
+
+            <nav id="site-nav" class="site-nav" aria-label="Основна навігація">
+                <a href="index.html">Головна</a>
+                <a href="index.html#about">Про нас</a>
+                <a href="menu.html">Меню</a>
+                <a href="index.html#gallery">Галерея</a>
+                <a href="index.html#contacts">Контакти</a>
+                <a class="nav-booking" href="booking.html"
+                   aria-current="page">Бронювання</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container booking-layout">
+            <div>
+                <p class="eyebrow">Ваш візит</p>
+                <h1 class="page-title">Забронювати столик</h1>
+
+                <p>
+                    Оберіть зручну дату, час та кількість гостей.
+                </p>
+
+                <img class="booking-image"
+                     src="images/restaurant.avif"
+                     alt="Інтер’єр Maison">
+            </div>
+
+            <div class="booking-card">
+                <h2>Дані візиту</h2>
+
+                <p class="demo-note">
+                    Демонстраційна форма. Заявки не надсилаються.
+                </p>
+
+                <form id="booking-form">
+                    <label for="guest">Ваше ім’я</label>
+                    <input id="guest" name="guest" type="text"
+                           autocomplete="name" maxlength="80"
+                           placeholder="Наприклад, Олександр" required>
+
+                    <label for="date">Дата</label>
+                    <input id="date" name="date" type="date" required>
+
+                    <label for="time">Час</label>
+                    <input id="time" name="time" type="time"
+                           min="10:00" max="21:30" required>
+
+                    <label for="guests">Кількість гостей</label>
+                    <input id="guests" name="guests" type="number"
+                           min="1" max="12" value="2" required>
+
+                    <button class="button button-primary" type="submit">
+                        Переглянути підтвердження
+                    </button>
+
+                    <p id="booking-message" role="status"
+                       aria-live="polite"></p>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <a class="brand" href="index.html">MAISON</a>
+            <p>© 2026 Maison. Навчальний проєкт.</p>
+        </div>
+    </footer>
+</body>
+</html>
